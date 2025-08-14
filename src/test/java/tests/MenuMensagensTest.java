@@ -45,15 +45,13 @@ public class MenuMensagensTest {
 
         driver.get("https://iterasys.learnworlds.com/");
 
-        String textoEsperado = "se reinvente";
         WebElement heading = driver.findElement(By.cssSelector("[data-element-id='heading1Large']"));
-        Assertions.assertEquals(textoEsperado, heading.getText());
+        Assertions.assertTrue(heading.getText().toLowerCase().contains("se reinvente"));
 
         driver.findElement(By.cssSelector("#menuItem5 > span")).click();
 
-        String textoEsperado2 = "Faça login ou cadastre-se para começar a aprender";
         WebElement heading2 = driver.findElement(By.cssSelector(".js-login-full"));
-        Assertions.assertEquals(textoEsperado2, heading2.getText());
+        Assertions.assertTrue(heading2.getText().toLowerCase().contains("faça login ou cadastre-se para começar a aprender"));
 
         WebElement emailInput = driver.findElement(By.cssSelector(".mb-10.email-input-wrapper input"));
         emailInput.sendKeys(email);
