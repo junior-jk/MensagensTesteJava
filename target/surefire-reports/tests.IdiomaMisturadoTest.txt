@@ -1,0 +1,11 @@
+-------------------------------------------------------------------------------
+Test set: tests.IdiomaMisturadoTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.081 s <<< FAILURE! - in tests.IdiomaMisturadoTest
+tests.IdiomaMisturadoTest.validarTextosMenuPrincipal  Time elapsed: 0.041 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.findElement(org.openqa.selenium.By)" because "this.driver" is null
+	at tests.IdiomaMisturadoTest.validarTextosMenuPrincipal(IdiomaMisturadoTest.java:44)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
